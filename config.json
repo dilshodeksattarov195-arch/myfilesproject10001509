@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsdalidate",
+        "uuid": 1213236,
+        "checksum": "vf1w9a"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
